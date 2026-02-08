@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+}
+.all{
+    display: flex;
+    gap: 25px;
+    margin-top: 10px;
+}
+.p1{
+    margin-left: 50px;
+}
+.im1{
+    margin-left: 50px;
+    margin-right: 550px;
+}
+.all3{
+  display: flex;
+  padding: 80px 60px;
+  gap: 60px;
+  background-color:rgb(215, 230, 255); 
+}
+.all2{
+    display: flex;
+    gap: 250px;
+    margin-left: 200px;
+}
+.txt1{
+    margin-top: 80px;
+}
+.h11{
+    color: rgba(9, 75, 114, 1);
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+.btn2{
+    padding: 7px 6px;
+    color: #ffffff;
+    background-color:rgba(9, 75, 114, 1);
+    margin: 5px auto;
+}
+.all2 img{
+    width: 80%;
+}
+.left {
+  width: 30%;
+  margin-left: 35px;
+
+}
+.left h2 {
+  font-size: 42px;
+  margin-bottom: 25px;
+}
+.left p {
+  color: #6b7280;
+  font-size: 16px;
+}
+.lright {
+  width: 65%;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+.row {
+  display: flex;
+  gap: 25px;
+}
+.card {
+  background: #ffffff;
+  width: 260px;
+  padding: 30px 25px;
+  border-radius: 14px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.06);
+  margin-top: 10px;
+}
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+.card p {
+  font-size: 14px;
+  color: #6b7280;
+}
+.all6{
+    text-align: center;
+    background-color:rgba(9, 75, 114, 1);
+    color: #ffffff;
+    padding-top: 35px;
+    padding-bottom: 35px;
+}
+.num{
+    display: flex;
+    text-align: center;
+    gap: 73px;
+    padding-left: 550px;
+    padding-top: 25px;
+}
+.t1{
+    display: flex;
+    text-align: center;
+    gap: 50px;
+    margin-left: 350px;
+    margin-top: 30px;
+}
+.all7{
+    text-align: center;
+    padding-top: 55px;
+    padding-bottom: 55px;
+    background-color:rgb(215, 230, 255); 
+}
+.all8{
+    display: flex;
+    gap: 150px;
+    padding-left: 250px;
+    padding-top: 35px;
+    padding-bottom: 35px;
+}
+.txt9{
+    padding-top: 30px;
+}
+.all11{
+    background-color: rgba(9, 75, 114, 1);
+    display: flex;
+    gap: 75px;
+    padding-left: 50px ;
+}
+.al1{
+    margin-left: 150px;
+}
